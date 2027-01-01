@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.appxpose/appxpose",
+  "title": "AppXpose",
+  "description": "Permissions and tracking SDKs of Android apps, compared with their Google Play data safety label.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Bahoz420/appxpose-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://appxpose.app/connector",
+  "icons": [
+    {
+      "src": "https://appxpose.app/app-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.appxpose.app/mcp"
+    }
+  ]
+}
