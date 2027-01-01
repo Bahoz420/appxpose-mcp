@@ -1,5 +1,7 @@
 # AppXpose MCP server: permissions and trackers of Android apps
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bahoz420-appxpose-mcp-e1fd42af/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bahoz420-appxpose-mcp-e1fd42af)
+
 Lets an AI assistant look up what an Android app may do on a phone: which permissions ask you first, which ones Android grants silently, which tracking SDKs were found, and whether the Google Play data safety label fits the app. Free, no account, no API key, read only.
 
 ```
